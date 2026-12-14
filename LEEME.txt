@@ -1,0 +1,11 @@
+RIDERS · Landing (G31 Mendonca y Zeiguer) · versión 14/12/2026
+
+Para actualizar GitHub Pages (repo lolamendoncaa/LANDING):
+1. Borrá del repo los archivos viejos (o reemplazalos) y subí TODO el contenido de esta carpeta
+   a la raíz del repo, respetando las carpetas: css, fonts, img, js, pdf.
+2. index.html tiene que quedar en la raíz.
+3. En 1 o 2 minutos se actualiza https://lolamendoncaa.github.io/LANDING/ (recargá con Cmd+Shift+R).
+
+Faltan, si querés agregarlos:
+- video/G31_Audiovisual_Mendonca-Zeiguer.mp4  (el trailer; el bloque 02 lo muestra solo)
+GitHub no acepta archivos de más de 100 MB.
